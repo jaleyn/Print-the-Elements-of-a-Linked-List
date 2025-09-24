@@ -1,1 +1,1 @@
-# Print-the-Elements-of-a-Linked-List
+# Print-the-Elements-of-a-Linked-List This program creates a singly linked list by adding nodes using the InsertNode method, which maintains both head and tail references. After building the list from user input, the printLinkedList function traverses it and prints each node’s data.
