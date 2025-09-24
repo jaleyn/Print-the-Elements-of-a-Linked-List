@@ -1,0 +1,1 @@
+# Print-the-Elements-of-a-Linked-ListThis program builds a singly linked list from user input by inserting nodes one by one. The printLinkedList function then traverses the list and prints each node’s value until the end of the list is reached.
